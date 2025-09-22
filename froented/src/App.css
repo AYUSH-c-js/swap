@@ -1,0 +1,198 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9d00 0%, #ff0080 100%);
+  font-family: 'Arial', sans-serif;
+}
+
+.App-header {
+  padding: 20px;
+  color: white;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.connect-btn {
+  background: #f6851b;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.connect-btn:hover {
+  background: #e2761b;
+  transform: translateY(-2px);
+}
+
+.swap-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.wallet-info {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.balances {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.swap-form h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.input-section {
+  margin: 25px 0;
+}
+
+.input-group {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  position: relative;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.input-with-max {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-with-max input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.max-btn {
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.max-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.output-amount {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  font-size: 18px;
+  color: #333;
+  text-align: left;
+}
+
+.token-label {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.arrow {
+  font-size: 24px;
+  margin: 10px 0;
+  color: #fff;
+}
+
+.quote-info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.swap-btn {
+  width: 100%;
+  background: #f6851b;
+  color: white;
+  border: none;
+  padding: 18px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.swap-btn:hover:not(:disabled) {
+  background: #e2761b;
+  transform: translateY(-2px);
+}
+
+.swap-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.transaction-info {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.transaction-info a {
+  color: #4fc3f7;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.transaction-info a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .App-header {
+    padding: 10px;
+  }
+  
+  .swap-container {
+    padding: 20px;
+  }
+  
+  .balances {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
